@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T09:22:31.247Z",
+  "at": "2026-12-03T13:48:15.529Z",
   "runner": "github-actions",
   "lighthouse": "lighthouse@13.6.0",
   "rows": [
@@ -7,12 +7,12 @@
       "slug": "sector",
       "live": {
         "up": true,
-        "ms": 172
+        "ms": 201
       },
       "stars": 0,
       "pushedAt": "2026-11-17T02:26:02Z",
       "lighthouse": {
-        "perf": 68,
+        "perf": 76,
         "a11y": 97
       }
     },
@@ -20,12 +20,12 @@
       "slug": "throwingtracker",
       "live": {
         "up": true,
-        "ms": 68
+        "ms": 204
       },
       "stars": 1,
       "pushedAt": "2026-11-21T17:10:24Z",
       "lighthouse": {
-        "perf": 97,
+        "perf": 80,
         "a11y": 95
       }
     },
@@ -33,7 +33,7 @@
       "slug": "discus-disaster",
       "live": {
         "up": true,
-        "ms": 121
+        "ms": 255
       },
       "stars": 0,
       "pushedAt": "2026-11-17T02:35:06Z",
@@ -46,7 +46,7 @@
       "slug": "dare-check",
       "live": {
         "up": true,
-        "ms": 123
+        "ms": 204
       },
       "stars": 1,
       "pushedAt": "2026-11-17T14:29:13Z",
@@ -59,12 +59,12 @@
       "slug": "options-lab",
       "live": {
         "up": true,
-        "ms": 75
+        "ms": 284
       },
       "stars": 2,
       "pushedAt": "2026-11-18T01:32:05Z",
       "lighthouse": {
-        "perf": 90,
+        "perf": 96,
         "a11y": 99
       }
     },
@@ -72,12 +72,12 @@
       "slug": "peach-dash",
       "live": {
         "up": true,
-        "ms": 111
+        "ms": 234
       },
       "stars": 1,
       "pushedAt": "2026-11-17T12:14:31Z",
       "lighthouse": {
-        "perf": 36,
+        "perf": 50,
         "a11y": 76
       }
     },
@@ -85,12 +85,12 @@
       "slug": "ragdoll-riot",
       "live": {
         "up": true,
-        "ms": 60
+        "ms": 81
       },
       "stars": 1,
       "pushedAt": "2026-11-17T14:28:06Z",
       "lighthouse": {
-        "perf": 98,
+        "perf": 100,
         "a11y": 100
       }
     },
@@ -98,12 +98,12 @@
       "slug": "globallingo",
       "live": {
         "up": true,
-        "ms": 67
+        "ms": 218
       },
       "stars": 1,
       "pushedAt": "2026-11-17T14:26:39Z",
       "lighthouse": {
-        "perf": 64,
+        "perf": 65,
         "a11y": 100
       }
     }
