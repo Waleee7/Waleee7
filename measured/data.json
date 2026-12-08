@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T19:29:06.277Z",
+  "at": "2026-12-08T00:45:13.364Z",
   "runner": "github-actions",
   "lighthouse": "lighthouse@13.6.0",
   "rows": [
@@ -7,12 +7,12 @@
       "slug": "sector",
       "live": {
         "up": true,
-        "ms": 190
+        "ms": 49
       },
       "stars": 0,
       "pushedAt": "2026-11-17T02:26:02Z",
       "lighthouse": {
-        "perf": 78,
+        "perf": 77,
         "a11y": 97
       }
     },
@@ -20,12 +20,12 @@
       "slug": "throwingtracker",
       "live": {
         "up": true,
-        "ms": 207
+        "ms": 41
       },
       "stars": 1,
       "pushedAt": "2026-11-21T17:10:24Z",
       "lighthouse": {
-        "perf": 98,
+        "perf": 93,
         "a11y": 95
       }
     },
@@ -33,7 +33,7 @@
       "slug": "discus-disaster",
       "live": {
         "up": true,
-        "ms": 199
+        "ms": 31
       },
       "stars": 0,
       "pushedAt": "2026-11-17T02:35:06Z",
@@ -46,7 +46,7 @@
       "slug": "dare-check",
       "live": {
         "up": true,
-        "ms": 376
+        "ms": 29
       },
       "stars": 1,
       "pushedAt": "2026-11-17T14:29:13Z",
@@ -59,12 +59,12 @@
       "slug": "options-lab",
       "live": {
         "up": true,
-        "ms": 224
+        "ms": 43
       },
       "stars": 2,
       "pushedAt": "2026-11-18T01:32:05Z",
       "lighthouse": {
-        "perf": 98,
+        "perf": 99,
         "a11y": 99
       }
     },
@@ -72,12 +72,12 @@
       "slug": "peach-dash",
       "live": {
         "up": true,
-        "ms": 232
+        "ms": 29
       },
       "stars": 1,
       "pushedAt": "2026-11-17T12:14:31Z",
       "lighthouse": {
-        "perf": 36,
+        "perf": 48,
         "a11y": 76
       }
     },
@@ -85,7 +85,7 @@
       "slug": "ragdoll-riot",
       "live": {
         "up": true,
-        "ms": 257
+        "ms": 27
       },
       "stars": 1,
       "pushedAt": "2026-11-17T14:28:06Z",
@@ -98,12 +98,12 @@
       "slug": "globallingo",
       "live": {
         "up": true,
-        "ms": 222
+        "ms": 27
       },
       "stars": 1,
       "pushedAt": "2026-11-17T14:26:39Z",
       "lighthouse": {
-        "perf": 70,
+        "perf": 65,
         "a11y": 100
       }
     }
